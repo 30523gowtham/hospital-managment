@@ -16,7 +16,7 @@
     <groupId>com.hospital</groupId>
     <artifactId>hospital-management</artifactId>
     <version>0.0.1-SNAPSHOT</version>
-    <packaging>war</packaging>
+    <packaging>jar</packaging>
     <name>hospital-management</name>
     <description>Spring Boot backend for hospital management</description>
 
