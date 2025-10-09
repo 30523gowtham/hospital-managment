@@ -1,4 +1,4 @@
-package com.hospital.hospital_managment;
+package com.hospital;
 
 import org.springframework.boot.SpringApplication;
 import org.springframework.boot.autoconfigure.SpringBootApplication;
